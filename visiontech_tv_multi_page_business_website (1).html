@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VisionTech TV - Venta especializada de televisores Smart TV 4K, pantallas OLED, QLED y servicios de montaje e instalación.">
+  <meta name="keywords" content="televisores, smart tv, oled, 4k, soporte pared tv, calibracion cine, comprar tv">
+  <meta name="author" content="VisionTech TV">
+  <title>VisionTech TV | Televisores & Servicios</title>                                      
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="logo" onclick="goToPage('home')">📺 VisionTech<span>TV</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a onclick="goToPage('home')" id="nav-home" class="active">Inicio</a></li>
+          <li><a onclick="goToPage('about')" id="nav-about">Nosotros</a></li>
+          <li><a onclick="goToPage('products')" id="nav-products">Productos</a></li>
+          <li><a onclick="goToPage('contact')" id="nav-contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+
+    <!-- 1. PÁGINA: INICIO (HOME) -->
+    <section id="page-home" class="page active-page">
+      <div class="hero">
+        <span class="badge">Especialistas en Televisores 2026</span>
+        <h1>La Mejor Experiencia Visual en Tu Salón</h1>
+        <p>Seleccionamos, calibramos y montamos los televisores 4K con mejor contraste puro y fidelidad cromática del mercado.</p>
+        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+          <button class="btn" onclick="goToPage('products')">Ver Televisores</button>
+          <button class="btn btn-outline" onclick="goToPage('contact')">Solicitar Asesoría</button>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge">Garantía</span>
+          <h3>Cobertura 3 Años</h3>
+          <p>Garantía completa en panel y electrónica para que disfrutes de tu televisor sin preocupaciones.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Instalación</span>
+          <h3>Montaje en Pared</h3>
+          <p>Técnicos especializados en fijación segura, ocultación de cableado y nivelado láser.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Calibración</span>
+          <h3>Ajuste Profesional ISF</h3>
+          <p>Calibramos brillo, balance de blancos y modo cineasta para una imagen idéntica al cine.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PÁGINA: NOSOTROS (ABOUT) -->
+    <section id="page-about" class="page">
+      <h2 class="section-title">Sobre VisionTech TV</h2>
+      <p class="section-sub">Más de una década conectando hogares con el cine en casa de alta fidelidad.</p>
+
+      <div class="grid-2" style="align-items: center; margin-bottom: 30px;">
+        <div class="card">
+          <h3>Nuestra Historia</h3>
+          <p style="margin-bottom: 12px;">Fundada en 2015, VisionTech TV nació como un taller de calibración y análisis de pantallas ante la llegada masiva del 4K y la tecnología HDR.</p>
+          <p>A diferencia de las grandes superficies comerciales, no despachamos cajas: probamos previamente la uniformidad de panel de cada televisor antes de la entrega.</p>
+        </div>
+
+        <div class="card">
+          <h3>Por Qué Elegirnos</h3>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
+            <li>✓ <strong>Transparencia:</strong> Te decimos cuándo conviene OLED o MiniLED según la luz de tu salón.</li>
+            <li>✓ <strong>Revisión Previa:</strong> Paneles testeados al 100% libres de píxeles muertos.</li>
+            <li>✓ <strong>Soporte Local:</strong> Asistencia técnica y servicio postventa directo.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PÁGINA: PRODUCTOS Y SERVICIOS -->
+    <section id="page-products" class="page">
+      <h2 class="section-title">Catálogo y Servicios</h2>
+      <p class="section-sub">Modelos destacados y servicios técnicos con presupuesto cerrado.</p>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge">OLED 4K · 120Hz</span>
+          <h3>VisionMaster 55"</h3>
+          <p>Contraste infinito, negros puros, HDMI 2.1 para PS5/Xbox y procesador de imagen con IA.</p>
+          <div class="price">899 €</div>
+          <button class="btn btn-outline" style="width: 100%;" onclick="requestProduct('VisionMaster 55 OLED')">Pedir Presupuesto</button>
+        </div>
+
+        <div class="card">
+          <span class="badge">MiniLED · 2000 nits</span>
+          <h3>Quantum Cinema 65"</h3>
+          <p>Brillo deslumbrante ideal para salones iluminados, deportes y películas en Dolby Vision.</p>
+          <div class="price">1.049 €</div>
+          <button class="btn btn-outline" style="width: 100%;" onclick="requestProduct('Quantum Cinema 65 MiniLED')">Pedir Presupuesto</button>
+        </div>
+
+        <div class="card">
+          <span class="badge">Servicio Técnico</span>
+          <h3>Instalación Completa</h3>
+          <p>Soporte de pared ultra-delgado incluido, fijación sobre pladur/ladrillo y sintonización.</p>
+          <div class="price">75 €</div>
+          <button class="btn btn-outline" style="width: 100%;" onclick="requestProduct('Instalación en Pared')">Contratar Servicio</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PÁGINA: CONTACTO -->
+    <section id="page-contact" class="page">
+      <h2 class="section-title">Contacta con Nosotros</h2>
+      <p class="section-sub">¿Tienes dudas sobre qué televisor comprar? Envíanos tu consulta.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Formulario de Presupuesto</h3>
+          <form id="contactForm" onsubmit="handleForm(event)">
+            <div class="form-group">
+              <label for="txtName">Nombre Completo *</label>
+              <input type="text" id="txtName" class="form-control" placeholder="Carlos Gómez" required>
+            </div>
+            <div class="form-group">
+              <label for="txtEmail">Correo Electrónico *</label>
+              <input type="email" id="txtEmail" class="form-control" placeholder="carlos@correo.com" required>
+            </div>
+            <div class="form-group">
+              <label for="selService">Interés</label>
+              <select id="selService" class="form-control">
+                <option value="Comprar Televisor">Comprar un Televisor</option>
+                <option value="Instalacion">Montaje en Pared</option>
+                <option value="Calibracion">Calibración de Imagen</option>
+                <option value="Consulta General">Otra consulta</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="txtMessage">Mensaje *</label>
+              <textarea id="txtMessage" class="form-control" rows="3" placeholder="Indícanos pulgadas deseadas o tus dudas..." required></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Enviar Consulta</button>
+            <div id="formSuccess" class="alert-success">¡Consulta enviada con éxito! Te contactaremos en menos de 24 horas.</div>
+          </form>
+        </div>
+
+        <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3>Datos de Atención</h3>
+            <p style="margin: 12px 0 6px;">📍 <strong>Tienda:</strong> Av. de la Imagen 44, 28002 Madrid</p>
+            <p style="margin-bottom: 6px;">📞 <strong>Teléfono:</strong> +34 912 345 678</p>
+            <p style="margin-bottom: 16px;">✉️ <strong>Email:</strong> info@visiontechtv.es</p>
+            <p style="font-size: 0.9rem;"><strong>Horario:</strong> Lunes a Viernes de 10:00 a 14:00 y de 16:30 a 20:00.</p>
+          </div>
+          <div style="background: #090e1a; padding: 14px; border-radius: 6px; border: 1px solid var(--border); margin-top: 20px;">
+            <p style="font-size: 0.85rem; color: #38bdf8;">💡 <strong>Consejo rápido:</strong> Para un televisor 4K de 55 pulgadas, la distancia ideal es entre 1,8 y 2,3 metros.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 VisionTech TV S.L. - Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       ROUTER INTERNO: NAVEGACIÓN INSTANTÁNEA ENTRE LAS 4 PÁGINAS
+       ========================================================= -->
+  <script>
+    const pages = ['home', 'about', 'products', 'contact'];
+
+    // Función para cambiar de página de forma fluida
+    function goToPage(pageId) {
+      if (!pages.includes(pageId)) pageId = 'home';
+
+      // Actualizar visibilidad de páginas
+      pages.forEach(id => {
+        const pageEl = document.getElementById('page-' + id);
+        const linkEl = document.getElementById('nav-' + id);
+        if (pageEl) pageEl.classList.toggle('active-page', id === pageId);
+        if (linkEl) linkEl.classList.toggle('active', id === pageId);
+      });
+
+      // Sincronizar hash de la URL sin recargar la página
+      window.location.hash = pageId;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Lleva el producto seleccionado al formulario de contacto
+    function requestProduct(productName) {
+      goToPage('contact');
+      document.getElementById('selService').value = 'Comprar Televisor';
+      document.getElementById('txtMessage').value = 'Hola, solicito información y presupuesto sobre: ' + productName;
+    }
+
+    // Manejo del formulario de contacto
+    function handleForm(e) {
+      e.preventDefault();
+      const alertBox = document.getElementById('formSuccess');
+      alertBox.style.display = 'block';
+      document.getElementById('contactForm').reset();
+      setTimeout(() => { alertBox.style.display = 'none'; }, 4500);
+    }
+
+    // Inicializar página al cargar según el hash (o por defecto 'home')
+    window.addEventListener('DOMContentLoaded', () => {
+      const currentHash = window.location.hash.replace('#', '');
+      goToPage(pages.includes(currentHash) ? currentHash : 'home');
+    });
+
+    // Permitir botones atrás/adelante del navegador
+    window.addEventListener('hashchange', () => {
+      const currentHash = window.location.hash.replace('#', '');
+      if (pages.includes(currentHash)) goToPage(currentHash);
+    });
+  </script>
+</body>
+</html>
